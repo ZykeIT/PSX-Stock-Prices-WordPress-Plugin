@@ -1,0 +1,23 @@
+# Dependencies & build output
+/vendor/
+/node_modules/
+/dist/
+*.zip
+composer.lock
+
+# Test & linter caches
+/.phpunit.result.cache
+/.phpcs.cache
+
+# Environment & local secrets
+.env
+.env.*
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+/.vscode/
+/.idea/
+*.swp

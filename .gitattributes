@@ -1,0 +1,10 @@
+# Exclude development, test, and CI files from GitHub & WordPress release archives
+/.github export-ignore
+/tests export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/composer.json export-ignore
+/composer.lock export-ignore
+/phpunit.xml.dist export-ignore
+/phpcs.xml.dist export-ignore
+/README.md export-ignore

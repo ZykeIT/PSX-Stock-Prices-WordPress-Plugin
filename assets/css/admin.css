@@ -1,0 +1,102 @@
+/* Admin Settings & Health Diagnostics Styles */
+.spfpsx-admin-wrap {
+	max-width: 980px;
+}
+.spfpsx-admin-ver {
+	font-size: 13px;
+	font-weight: 500;
+	color: #64748b;
+	margin-left: 6px;
+}
+.spfpsx-admin-panel {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 18px 20px;
+	margin: 18px 0;
+}
+.spfpsx-admin-panel__head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+.spfpsx-admin-panel__head h2 {
+	margin: 0;
+}
+.spfpsx-admin-actions {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+.spfpsx-admin-kpis {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 12px;
+}
+.spfpsx-admin-kpi {
+	background: #f6f7f7;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	padding: 12px 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+.spfpsx-admin-kpi__label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #64748b;
+	font-weight: 600;
+}
+.spfpsx-admin-kpi__val {
+	font-size: 18px;
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+}
+.spfpsx-admin-kpi__sub {
+	font-size: 12px;
+	color: #64748b;
+}
+.spfpsx-admin-dot {
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	display: inline-block;
+}
+.spfpsx-admin-dot.is-open {
+	background: #10b981;
+}
+.spfpsx-admin-dot.is-closed {
+	background: #94a3b8;
+}
+.spfpsx-admin-info {
+	margin-top: 12px;
+	padding: 10px 12px;
+	background: #f0f9ff;
+	border-left: 4px solid #0284c7;
+	color: #0c4a6e;
+	font-size: 13px;
+}
+.spfpsx-admin-error {
+	margin-top: 12px;
+	padding: 10px 12px;
+	background: #fff1f2;
+	border-left: 4px solid #be123c;
+	color: #881337;
+	font-size: 13px;
+}
+.spfpsx-admin-form {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 12px 20px 20px;
+}
+.spfpsx-ref-table code {
+	font-size: 12px;
+	user-select: all;
+}

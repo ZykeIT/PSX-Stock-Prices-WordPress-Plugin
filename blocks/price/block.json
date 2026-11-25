@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "stock-prices-for-psx/price",
+	"version": "2.0.0",
+	"title": "PSX Inline Stock Price",
+	"category": "widgets",
+	"icon": "chart-line",
+	"description": "Display a compact Pakistan Stock Exchange (PSX) stock price with optional change percentage.",
+	"keywords": ["psx", "stock", "price", "pakistan", "kse100"],
+	"textdomain": "stock-prices-for-psx",
+	"editorScript": "spfpsx-blocks-editor",
+	"style": "spfpsx-frontend",
+	"supports": {
+		"html": false,
+		"align": false
+	},
+	"attributes": {
+		"symbol": {
+			"type": "string",
+			"default": "FABL"
+		},
+		"showSymbol": {
+			"type": "boolean",
+			"default": true
+		},
+		"showCurrency": {
+			"type": "boolean",
+			"default": true
+		},
+		"showChange": {
+			"type": "boolean",
+			"default": true
+		},
+		"theme": {
+			"type": "string",
+			"default": "auto"
+		}
+	}
+}

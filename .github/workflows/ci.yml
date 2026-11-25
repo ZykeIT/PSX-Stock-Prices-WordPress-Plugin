@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: PHP ${{ matrix.php }} Lint, Tests & Archive Check
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.0', '8.1', '8.2', '8.3', '8.4']
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP ${{ matrix.php }}
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: dom, libxml, json, zip
+          tools: composer:v2
+
+      - name: PHP Syntax Lint
+        run: composer lint
+
+      - name: Validate Gutenberg block.json manifests
+        run: |
+          php -r '
+          foreach (glob("blocks/*/block.json") as $file) {
+              $data = json_decode(file_get_contents($file), true);
+              if (!is_array($data) || ($data["apiVersion"] ?? 0) !== 3) {
+                  fwrite(STDERR, "Invalid block.json: $file\n");
+                  exit(1);
+              }
+              echo "OK: $file\n";
+          }
+          '
+
+      - name: Install Composer dev dependencies
+        run: composer update --no-interaction --no-progress --prefer-dist
+
+      - name: Run PHPUnit test suite
+        run: vendor/bin/phpunit
+
+      - name: Verify clean WordPress release archive (.gitattributes)
+        if: matrix.php == '8.3'
+        run: |
+          git archive --format=zip --prefix=stock-prices-for-psx/ HEAD -o /tmp/stock-prices-for-psx.zip
+          php -r '
+          $zip = new ZipArchive();
+          if ($zip->open("/tmp/stock-prices-for-psx.zip") !== true) { exit(1); }
+          $forbidden = ["tests/", ".github/", "vendor/", "composer.json", "phpunit.xml.dist", "phpcs.xml.dist"];
+          for ($i = 0; $i < $zip->numFiles; $i++) {
+              $name = $zip->getNameIndex($i);
+              foreach ($forbidden as $bad) {
+                  if (strpos($name, $bad) !== false) {
+                      fwrite(STDERR, "Forbidden dev file leaked into release archive: $name\n");
+                      exit(1);
+                  }
+              }
+          }
+          echo "Verified clean WordPress release archive (" . $zip->numFiles . " entries)\n";
+          '

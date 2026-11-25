@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "stock-prices-for-psx/ticker",
+	"version": "2.0.0",
+	"title": "PSX Scrolling Ticker Tape",
+	"category": "widgets",
+	"icon": "controls-forward",
+	"description": "Display a smooth CSS-only scrolling ticker tape of PSX stocks and market indices.",
+	"keywords": ["psx", "ticker", "marquee", "stocks", "kse100"],
+	"textdomain": "stock-prices-for-psx",
+	"editorScript": "spfpsx-blocks-editor",
+	"style": "spfpsx-frontend",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"attributes": {
+		"symbols": {
+			"type": "string",
+			"default": "KSE100,KMI30,OGDC,MEBL,LUCK,SYS,HUBC,ENGRO,FABL,MCB"
+		},
+		"preset": {
+			"type": "string",
+			"default": ""
+		},
+		"limit": {
+			"type": "number",
+			"default": 10
+		},
+		"speed": {
+			"type": "number",
+			"default": 32
+		},
+		"pauseOnHover": {
+			"type": "boolean",
+			"default": true
+		},
+		"theme": {
+			"type": "string",
+			"default": "auto"
+		}
+	}
+}

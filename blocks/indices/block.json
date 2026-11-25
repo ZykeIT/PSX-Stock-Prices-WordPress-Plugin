@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "stock-prices-for-psx/indices",
+	"version": "2.0.0",
+	"title": "PSX Market Indices",
+	"category": "widgets",
+	"icon": "chart-area",
+	"description": "Display live Pakistan Stock Exchange indices (KSE-100, KMI-30, KSE-30, All Share) with PKT market status.",
+	"keywords": ["psx", "indices", "kse100", "kmi30", "pakistan"],
+	"textdomain": "stock-prices-for-psx",
+	"editorScript": "spfpsx-blocks-editor",
+	"style": "spfpsx-frontend",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"attributes": {
+		"indices": {
+			"type": "string",
+			"default": "KSE100,KMI30,KSE30,ALLSHR,KMIALLSHR"
+		},
+		"layout": {
+			"type": "string",
+			"default": "grid"
+		},
+		"showStatus": {
+			"type": "boolean",
+			"default": true
+		},
+		"theme": {
+			"type": "string",
+			"default": "auto"
+		}
+	}
+}

@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "stock-prices-for-psx/quote-card",
+	"version": "2.0.0",
+	"title": "PSX Stock Quote Card",
+	"category": "widgets",
+	"icon": "analytics",
+	"description": "Display a responsive PSX stock card with price, OHLCV, Shariah/KSE-100/KMI-30 badges, and pure inline SVG sparkline.",
+	"keywords": ["psx", "quote", "stock", "sparkline", "shariah", "pakistan"],
+	"textdomain": "stock-prices-for-psx",
+	"editorScript": "spfpsx-blocks-editor",
+	"style": "spfpsx-frontend",
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"attributes": {
+		"symbol": {
+			"type": "string",
+			"default": "MEBL"
+		},
+		"showChart": {
+			"type": "boolean",
+			"default": true
+		},
+		"chartRange": {
+			"type": "string",
+			"default": "1M"
+		},
+		"showOhlcv": {
+			"type": "boolean",
+			"default": true
+		},
+		"showBadges": {
+			"type": "boolean",
+			"default": true
+		},
+		"theme": {
+			"type": "string",
+			"default": "auto"
+		}
+	}
+}
