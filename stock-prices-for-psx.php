@@ -1,14 +1,14 @@
 <?php
 /**
  * Plugin Name:       Stock Prices for PSX
- * Plugin URI:        https://github.com/Khashif-Finance/PSX-Stock-Prices-WordPress-Plugin
+ * Plugin URI:        https://github.com/ZykeIT/PSX-Stock-Prices-WordPress-Plugin
  * Description:       Lightweight, responsive Pakistan Stock Exchange (PSX) stock prices, rich quote cards, market indices, scrolling ticker tape, and pure SVG sparklines with smart PKT market-hours caching.
  * Version:           2.0.0
  * Requires at least: 6.6
  * Tested up to:      7.1
  * Requires PHP:      8.0
- * Author:            Khashif Sarfraz
- * Author URI:        https://github.com/Khashif-Finance
+ * Author:            ZykeIT
+ * Author URI:        https://github.com/ZykeIT
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       stock-prices-for-psx

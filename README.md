@@ -44,7 +44,7 @@ All blocks and shortcodes accept `theme="auto"`, `theme="light"`, or `theme="dar
 ### Option 2: Direct Clone (Zero Build Step)
 No `npm` or `composer` build is required for production use:
 ```bash
-git clone https://github.com/Khashif-Finance/PSX-Stock-Prices-WordPress-Plugin.git wp-content/plugins/stock-prices-for-psx
+git clone https://github.com/ZykeIT/PSX-Stock-Prices-WordPress-Plugin.git wp-content/plugins/stock-prices-for-psx
 ```
 
 ---
@@ -82,6 +82,9 @@ composer test
 
 Market quotes, indices, and historical bars are provided for informational and educational display only and do not constitute investment or financial advice. By default, the plugin queries publicly accessible pages on `https://dps.psx.com.pk` server-side with polite batch caching (no visitor data or PII is sent). Site owners using PSX data for commercial redistribution should review PSX's Terms of Use and obtain appropriate market data licensing from PSX (`marketdatarequest@psx.com.pk`), or connect a licensed feed via the pluggable provider settings.
 
-## Author & License
+## Author, Contributors & License
 
-Built by **Khashif Sarfraz** (`khashif.finance@gmail.com`). Licensed under **GPL-2.0-or-later** — see [LICENSE](./LICENSE).
+- **Author:** [ZykeIT](https://github.com/ZykeIT)
+- **Contributor:** **Khashif Finance** (`khashif.finance@gmail.com`)
+
+Licensed under **GPL-2.0-or-later** — see [LICENSE](./LICENSE).

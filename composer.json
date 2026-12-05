@@ -1,12 +1,18 @@
 {
-	"name": "khashif-finance/stock-prices-for-psx",
+	"name": "zykeit/stock-prices-for-psx",
 	"description": "Lightweight, responsive Pakistan Stock Exchange (PSX) WordPress plugin with Gutenberg blocks, shortcodes, smart PKT market-hours caching, and pure inline SVG sparklines.",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
-			"name": "Khashif Sarfraz",
-			"email": "khashif.finance@gmail.com"
+			"name": "ZykeIT",
+			"homepage": "https://github.com/ZykeIT",
+			"role": "Author"
+		},
+		{
+			"name": "Khashif Finance",
+			"email": "khashif.finance@gmail.com",
+			"role": "Contributor"
 		}
 	],
 	"require": {

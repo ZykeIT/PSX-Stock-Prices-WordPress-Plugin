@@ -1,5 +1,5 @@
 === Stock Prices for PSX ===
-Contributors: khashifsarfraz
+Contributors: zykeit, khashiffinance
 Tags: psx, pakistan stock exchange, stock prices, kse100, stock ticker
 Requires at least: 6.6
 Tested up to: 7.1
